@@ -39,10 +39,10 @@ const Achievements = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.45, delay: index * 0.06 }}
-            className="glass-card p-6 text-center"
+            className="glass-card card-hover p-6 text-center"
           >
-            <p className="text-4xl font-semibold tracking-tight text-slate-950">{stat.value}</p>
-            <p className="mt-3 text-sm leading-6 text-slate-600">{stat.label}</p>
+            <p className="gradient-text font-display text-5xl font-bold tracking-tight">{stat.value}</p>
+            <p className="mt-4 text-sm leading-6 text-muted">{stat.label}</p>
           </motion.div>
         ))}
       </div>
@@ -55,15 +55,15 @@ const Achievements = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.45, delay: index * 0.06 }}
-            className="glass-card p-6"
+            className="glass-card card-hover p-6"
           >
             <div className="flex items-center gap-4">
-              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-slate-900 text-white">
+              <div className="icon-tile h-12 w-12">
                 <item.icon className="h-5 w-5" />
               </div>
-              <h3 className="text-xl font-semibold text-slate-950">{item.title}</h3>
+              <h3 className="text-xl font-semibold text-ink">{item.title}</h3>
             </div>
-            <p className="mt-5 text-sm leading-7 text-slate-600">{item.description}</p>
+            <p className="mt-5 text-sm leading-7 text-muted">{item.description}</p>
           </motion.div>
         ))}
       </div>

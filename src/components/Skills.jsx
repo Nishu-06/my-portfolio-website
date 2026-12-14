@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { FaBrain, FaCode, FaDatabase, FaLayerGroup, FaRobot, FaServer, FaTools } from 'react-icons/fa'
+import { FaBrain, FaCode, FaDatabase, FaExchangeAlt, FaReact, FaRobot, FaServer, FaTools } from 'react-icons/fa'
 
 const Skills = () => {
   const skillCategories = [
@@ -14,8 +14,13 @@ const Skills = () => {
       skills: ['Node.js', 'Express.js', 'Spring Boot', 'REST APIs', 'JWT Authentication', 'Microservices'],
     },
     {
+      title: 'Messaging & Integration',
+      icon: FaExchangeAlt,
+      skills: ['Apache Camel', 'IBM MQ'],
+    },
+    {
       title: 'Frontend',
-      icon: FaLayerGroup,
+      icon: FaReact,
       skills: ['React.js', 'Next.js', 'Zustand', 'Tailwind CSS'],
     },
     {
@@ -26,7 +31,7 @@ const Skills = () => {
     {
       title: 'DevOps & Tools',
       icon: FaTools,
-      skills: ['Git', 'GitHub', 'GitHub Actions', 'CI/CD', 'Docker', 'AWS', 'Linux', 'Postman', 'Jira', 'Vercel', 'Render'],
+      skills: ['Git', 'GitHub', 'CI/CD', 'Docker', 'Podman', 'AWS', 'Linux', 'Azure DevOps', 'Ansible', 'Maven', 'Postman', 'Jira'],
     },
     {
       title: 'AI & Generative AI',
@@ -59,20 +64,20 @@ const Skills = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: index * 0.06 }}
-            className="glass-card p-6"
+            className="glass-card card-hover p-6"
           >
             <div className="flex items-center gap-4">
-              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-slate-900 text-white">
+              <div className="icon-tile h-12 w-12">
                 <category.icon className="h-5 w-5" />
               </div>
-              <h3 className="text-xl font-semibold text-slate-950">{category.title}</h3>
+              <h3 className="text-xl font-semibold text-ink">{category.title}</h3>
             </div>
 
             <div className="mt-6 flex flex-wrap gap-2">
               {category.skills.map((skill) => (
                 <span
                   key={skill}
-                  className="rounded-full border border-slate-200 bg-white/80 px-3 py-1.5 text-sm font-medium text-slate-700"
+                  className="chip"
                 >
                   {skill}
                 </span>

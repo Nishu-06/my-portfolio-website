@@ -4,11 +4,25 @@ import { FaBriefcase, FaCode, FaLaptopCode, FaRobot } from 'react-icons/fa'
 const Experience = () => {
   const experiences = [
     {
+      title: 'Analyst Developer (Technology Apprentice)',
+      organization: 'Standard Chartered GBS',
+      period: 'Nov 2026 - Present',
+      current: true,
+      achievements: [
+        'Developed and modernized an enterprise EDM-to-LMS batch-processing application, working across backend processing components, system integrations, and end-to-end workflows using Java, Spring Boot, Apache Camel, Hive JDBC, and IBM MQ.',
+        'Containerized Java services with multi-stage Dockerfiles and deployed them using Podman and Podman Compose.',
+        'Integrated build, security scanning, and deployment stages into Azure DevOps CI/CD pipelines.',
+        'Automated Linux deployments with Ansible playbooks and distributed container images through JFrog Artifactory.',
+        'Resolved backend issues involving Spring dependency injection, bean configuration, and Apache Camel integration.',
+      ],
+      icon: FaBriefcase,
+    },
+    {
       title: 'Technical Content Engineer Intern',
       organization: 'HackerEarth',
-      period: 'Jul 2026 - Present',
+      period: 'Jul 2026 - Nov 2026',
       achievements: [
-        'Engineer technical questions end-to-end across programming, databases, DevOps, and full-stack domains, writing reference solutions, automated test suites, and validation logic that run on HackerEarth\u2019s assessment platform.',
+        'Engineered technical questions end-to-end across programming, databases, DevOps, and full-stack domains, writing reference solutions, automated test suites, and validation logic for HackerEarth\u2019s assessment platform.',
         'Architected full-stack applications from scratch as candidate-ready codebases, building the project structure, boilerplate, and working frontend and backend reference implementation to mirror real-world systems.',
         'Designed relational schemas, queries, and validation logic across PostgreSQL, MS SQL Server, Oracle, and MySQL.',
         'Configured deployment environments and CI/CD pipelines for DevOps problems on real infrastructure workflows.',
@@ -46,7 +60,7 @@ const Experience = () => {
     <section id="experience" className="section-shell">
       <div className="section-heading">
         <span className="section-kicker">Experience</span>
-        <h2 className="section-title">Hands-on work across platform engineering, product, and AI.</h2>
+        <h2 className="section-title">Platform engineering, enterprise integrations, and product development.</h2>
         <div className="section-rule" />
       </div>
 
@@ -58,28 +72,36 @@ const Experience = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: index * 0.08 }}
-            className="glass-card p-7 md:p-8"
+            className="glass-card card-hover p-7 md:p-8"
           >
             <div className="flex flex-col gap-6 md:flex-row md:items-start">
-              <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-slate-900 text-white">
+              <div className="icon-tile h-14 w-14">
                 <exp.icon className="h-6 w-6" />
               </div>
 
               <div className="flex-1">
                 <div className="flex flex-col gap-3 md:flex-row md:items-start md:justify-between">
                   <div>
-                    <h3 className="text-2xl font-semibold text-slate-950">{exp.title}</h3>
-                    <p className="mt-2 text-base font-medium text-slate-700">{exp.organization}</p>
+                    <h3 className="text-2xl font-semibold text-ink">{exp.title}</h3>
+                    <p className="mt-2 text-base font-medium text-body">{exp.organization}</p>
                   </div>
-                  <span className="rounded-full border border-slate-200 bg-white/80 px-4 py-2 text-sm font-medium text-slate-600">
-                    {exp.period}
-                  </span>
+                  <div className="flex flex-wrap items-center gap-2">
+                    {exp.current && (
+                      <span className="badge-current">
+                        <span className="h-1.5 w-1.5 rounded-full bg-accent" />
+                        Current
+                      </span>
+                    )}
+                    <span className="meta-chip">
+                      {exp.period}
+                    </span>
+                  </div>
                 </div>
 
-                <ul className="mt-6 space-y-3 text-sm leading-7 text-slate-700 md:text-base">
+                <ul className="mt-6 space-y-3 text-sm leading-7 text-body md:text-base">
                   {exp.achievements.map((achievement) => (
                     <li key={achievement} className="flex items-start gap-3">
-                      <FaCode className="mt-1 h-4 w-4 flex-shrink-0 text-slate-900" />
+                      <FaCode className="mt-1 h-4 w-4 flex-shrink-0 text-accent" />
                       <span>{achievement}</span>
                     </li>
                   ))}

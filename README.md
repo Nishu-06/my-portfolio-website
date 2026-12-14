@@ -1,6 +1,6 @@
 # Nishu Kumari - Portfolio Website
 
-A modern, responsive portfolio website showcasing my skills, projects, and experience as a Software Engineer working across backend systems, full-stack development, and applied AI.
+A modern, responsive portfolio website showcasing my skills, projects, and experience as a Software Developer working across backend systems, full-stack development, and applied AI.
 
 ## Features
 
@@ -104,7 +104,7 @@ To customize the portfolio with your own information:
 - **Education** - Academic background
 - **Skills** - Technical and soft skills
 - **Projects** - Showcase of projects
-- **Experience** - Internships and freelance work
+- **Experience** - Full-time, internship, and freelance work
 - **Achievements** - Competitive programming and hackathon highlights
 - **Certifications** - Professional certifications
 - **Contact** - Contact information and social links

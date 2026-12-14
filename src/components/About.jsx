@@ -3,9 +3,9 @@ import { FaEnvelope, FaMapMarkerAlt, FaPhone } from 'react-icons/fa'
 
 const About = () => {
   const quickFacts = [
-    { label: 'Education', value: 'B.Tech in Computer Science and Engineering, VIT Andhra Pradesh' },
-    { label: 'Core Stack', value: 'Java, Node.js, Express.js, Spring Boot, React.js, PostgreSQL, MongoDB' },
-    { label: 'Interests', value: 'Backend engineering, generative AI, problem solving' },
+    { label: 'Education', value: 'B.Tech in Computer Science and Engineering, VIT Andhra Pradesh (2026)' },
+    { label: 'Core Stack', value: 'Java, Spring Boot, Apache Camel, IBM MQ, Docker, Azure DevOps, Ansible' },
+    { label: 'Interests', value: 'Backend platforms, system integration, full-stack products, applied AI' },
   ]
 
   const contactInfo = [
@@ -20,7 +20,7 @@ const About = () => {
         <span className="section-kicker">About</span>
         <h2 className="section-title">A developer focused on execution, clarity, and growth.</h2>
         <p className="section-copy">
-          I enjoy turning ideas into polished software experiences, combining solid engineering fundamentals with a practical product mindset.
+          I build and support backend services and enterprise workflows, and bring that same practical approach to full-stack and AI-enabled products.
         </p>
         <div className="section-rule" />
       </div>
@@ -33,25 +33,25 @@ const About = () => {
           transition={{ duration: 0.6 }}
           className="glass-card p-8 md:p-10"
         >
-          <div className="space-y-5 text-base leading-8 text-slate-600 md:text-lg">
+          <div className="space-y-5 text-base leading-8 text-muted md:text-lg">
             <p>
-              I&apos;m a software engineer working at the intersection of backend systems, full-stack development, and applied AI. I currently engineer technical assessment content end-to-end, writing reference solutions, automated test suites, and candidate-ready full-stack codebases across programming, databases, DevOps, and full-stack domains.
+              I&apos;m a software developer at Standard Chartered GBS, where I work on an enterprise EDM-to-LMS batch-processing application and Java services. My work spans backend processing, system integrations, containerized deployments, and CI/CD automation.
             </p>
             <p>
-              I work with Java, JavaScript, Python, and SQL, building services with Node.js, Express.js, and Spring Boot, interfaces with React.js and Next.js, and data layers across PostgreSQL, MySQL, MS SQL Server, Oracle, MongoDB, and Redis.
+              My day-to-day stack includes Java, Spring Boot, Apache Camel, Hive JDBC, IBM MQ, Docker, Podman, Azure DevOps, Ansible, and JFrog Artifactory. I also build with JavaScript, Node.js, React, SQL, and databases including PostgreSQL, MySQL, Oracle, MongoDB, and Redis.
             </p>
             <p>
-              Beyond development, I keep my problem-solving sharp through data structures and algorithms, and I work hands-on with modern AI workflows including prompt engineering, RAG pipelines, agentic AI, and OpenAI APIs.
+              Earlier roles at HackerEarth and UV Netware gave me experience in technical assessment engineering and B2B SaaS product development. I also build AI-enabled applications using LLMs, RAG, agentic workflows, prompt engineering, and OpenAI APIs.
             </p>
           </div>
 
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {quickFacts.map((fact) => (
-              <div key={fact.label} className="rounded-[1.25rem] border border-slate-200 bg-white/80 p-5">
-                <p className="text-xs font-semibold uppercase tracking-[0.22em] text-slate-500">
+              <div key={fact.label} className="rounded-2xl border border-line bg-surface-muted p-5">
+                <p className="font-mono text-[0.62rem] font-medium uppercase tracking-[0.2em] text-accent">
                   {fact.label}
                 </p>
-                <p className="mt-3 text-sm leading-6 text-slate-800">{fact.value}</p>
+                <p className="mt-3 text-sm leading-6 text-ink">{fact.value}</p>
               </div>
             ))}
           </div>
@@ -64,30 +64,30 @@ const About = () => {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="glass-card p-8"
         >
-          <p className="text-xs font-semibold uppercase tracking-[0.24em] text-slate-500">
+          <p className="font-mono text-[0.62rem] font-medium uppercase tracking-[0.2em] text-accent">
             Contact Snapshot
           </p>
-          <h3 className="mt-3 text-2xl font-semibold text-slate-950">Professional and easy to reach.</h3>
-          <p className="mt-3 text-sm leading-7 text-slate-600">
+          <h3 className="mt-3 text-2xl font-semibold text-ink">Professional and easy to reach.</h3>
+          <p className="mt-3 text-sm leading-7 text-muted">
             I&apos;m open to software engineering roles and opportunities where I can contribute across backend, full-stack, and AI-enabled product work.
           </p>
 
           <div className="mt-8 space-y-4">
             {contactInfo.map((item) => (
-              <div key={item.label} className="flex items-start gap-4 rounded-[1.25rem] border border-slate-200 bg-white/80 p-4">
-                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-slate-900 text-white">
+              <div key={item.label} className="flex items-start gap-4 rounded-2xl border border-line bg-surface-muted p-4">
+                <div className="icon-tile h-12 w-12">
                   <item.icon className="h-5 w-5" />
                 </div>
                 <div>
-                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">
+                  <p className="font-mono text-[0.62rem] font-medium uppercase tracking-[0.2em] text-faint">
                     {item.label}
                   </p>
                   {item.href ? (
-                    <a href={item.href} className="mt-2 inline-block text-sm font-medium text-slate-800 hover:text-slate-950">
+                    <a href={item.href} className="mt-2 inline-block text-sm font-medium text-ink hover:text-accent">
                       {item.value}
                     </a>
                   ) : (
-                    <p className="mt-2 text-sm font-medium text-slate-800">{item.value}</p>
+                    <p className="mt-2 text-sm font-medium text-ink">{item.value}</p>
                   )}
                 </div>
               </div>

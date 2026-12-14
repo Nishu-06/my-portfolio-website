@@ -60,7 +60,7 @@ const Contact = () => {
         <span className="section-kicker">Contact</span>
         <h2 className="section-title">Let&apos;s build something useful together.</h2>
         <p className="section-copy">
-          I&apos;m open to software engineering roles across backend, full-stack, and AI-driven products, and to teams working on strong engineering problems.
+          I&apos;m open to software developer roles across backend, full-stack, and AI-driven products, and to teams working on strong engineering problems.
         </p>
         <div className="section-rule" />
       </div>
@@ -73,27 +73,27 @@ const Contact = () => {
           transition={{ duration: 0.5 }}
           className="glass-card p-8"
         >
-          <p className="text-xs font-semibold uppercase tracking-[0.24em] text-slate-500">
+          <p className="font-mono text-[0.62rem] font-medium uppercase tracking-[0.2em] text-accent">
             Reach Out
           </p>
-          <h3 className="mt-3 text-3xl font-semibold text-slate-950">Available for the next meaningful opportunity.</h3>
-          <p className="mt-4 max-w-2xl text-base leading-8 text-slate-600">
+          <h3 className="mt-3 text-3xl font-semibold text-ink">Available for the next meaningful opportunity.</h3>
+          <p className="mt-4 max-w-2xl text-base leading-8 text-muted">
             If you&apos;re hiring, collaborating on a project, or just want to discuss software engineering, I&apos;d be happy to connect. The quickest way to reach me is by email.
           </p>
 
           <div className="mt-8 grid gap-4 md:grid-cols-2">
             {contactMethods.map((method) => {
               const content = (
-                <div className="rounded-[1.25rem] border border-slate-200 bg-white/85 p-5 transition-colors duration-200 hover:bg-white">
+                <div className="rounded-2xl border border-line bg-surface-muted p-5 transition-colors duration-300 hover:border-accent">
                   <div className="flex items-center gap-4">
-                    <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-slate-900 text-white">
+                    <div className="icon-tile h-11 w-11">
                       <method.icon className="h-4 w-4" />
                     </div>
                     <div>
-                      <p className="text-xs font-semibold uppercase tracking-[0.18em] text-slate-500">
+                      <p className="font-mono text-[0.62rem] font-medium uppercase tracking-[0.2em] text-faint">
                         {method.label}
                       </p>
-                      <p className="mt-2 text-sm font-medium leading-6 text-slate-800">
+                      <p className="mt-2 text-sm font-medium leading-6 text-ink">
                         {method.value}
                       </p>
                     </div>
@@ -127,22 +127,22 @@ const Contact = () => {
           className="glass-card flex flex-col justify-between p-8"
         >
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.24em] text-slate-500">
+            <p className="font-mono text-[0.62rem] font-medium uppercase tracking-[0.2em] text-accent">
               Quick Actions
             </p>
-            <h3 className="mt-3 text-2xl font-semibold text-slate-950">Simple ways to start a conversation.</h3>
+            <h3 className="mt-3 text-2xl font-semibold text-ink">Simple ways to start a conversation.</h3>
           </div>
 
           <div className="mt-8 space-y-4">
             <a
               href="mailto:kumarinishu407@gmail.com?subject=Portfolio%20Inquiry&body=Hello%20Nishu,"
-              className="inline-flex w-full items-center justify-center rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition-transform duration-200 hover:-translate-y-0.5"
+              className="btn-primary w-full"
             >
               Send an Email
             </a>
             <button
               onClick={copyEmailToClipboard}
-              className="inline-flex w-full items-center justify-center gap-2 rounded-full border border-slate-300 px-6 py-3 text-sm font-semibold text-slate-800 transition-colors duration-200 hover:bg-white"
+              className="btn-ghost w-full"
             >
               {emailCopied ? (
                 <>
@@ -158,10 +158,11 @@ const Contact = () => {
             </button>
           </div>
 
-          <div className="mt-10 border-t border-slate-200 pt-6 text-sm leading-7 text-slate-500">
-            <p>Nishu Kumari</p>
-            <p>Software Engineer &mdash; Backend, Full-Stack, and Applied AI</p>
-            <p className="mt-3">© 2026 All rights reserved.</p>
+          <div className="mt-10 border-t border-line pt-6">
+            <p className="font-display text-base font-semibold text-ink">Nishu Kumari</p>
+            <p className="mt-1.5 text-sm leading-6 text-muted">
+              Software Developer &mdash; Backend, Full-Stack, and Applied AI
+            </p>
           </div>
         </motion.div>
       </div>

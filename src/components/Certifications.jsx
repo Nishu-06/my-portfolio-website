@@ -59,18 +59,18 @@ const Certifications = () => {
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.45, delay: index * 0.06 }}
-            className="glass-card flex h-full flex-col p-6 transition-transform duration-200 hover:-translate-y-1"
+            className="glass-card card-hover flex h-full flex-col p-6"
           >
             <div className="flex items-start justify-between gap-4">
-              <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-slate-900 text-white">
+              <div className="icon-tile h-12 w-12">
                 <cert.icon className="h-5 w-5" />
               </div>
-              <FaExternalLinkAlt className="mt-1 h-4 w-4 text-slate-400" />
+              <FaExternalLinkAlt className="mt-1 h-4 w-4 text-faint" />
             </div>
 
-            <h3 className="mt-5 text-lg font-semibold leading-7 text-slate-950">{cert.name}</h3>
-            <p className="mt-3 text-sm font-medium text-slate-700">{cert.issuer}</p>
-            <p className="mt-1 text-sm text-slate-500">{cert.date}</p>
+            <h3 className="mt-5 text-lg font-semibold leading-7 text-ink">{cert.name}</h3>
+            <p className="mt-3 text-sm font-medium text-body">{cert.issuer}</p>
+            <p className="mt-1 text-sm text-faint">{cert.date}</p>
           </motion.a>
         ))}
       </div>
